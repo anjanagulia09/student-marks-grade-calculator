@@ -13,7 +13,19 @@ total = sum(marks)
 max_total = len(subjects) * 100
 percentage = total / max_total * 100
 
+if percentage >= 90:
+    grade = "A+"
+elif percentage >= 75:
+    grade = "A"
+elif percentage >= 60:
+    grade = "B"
+elif percentage >= 40:
+    grade = "C"
+else:
+    grade = "Fail"
+
 print()
 print("Name : ",name)
 print("Total : ", total, "/", max_total)
 print("Percentage : ", round(percentage, 2), "%")
+print("Grade : ", grade)
